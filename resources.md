@@ -365,6 +365,7 @@ I also have an older post [A friendly introduction to machine learning compilers
     A study on how the feedback protocol influences a model's training performance.
 1. [Feedback-Based Self-Learning in Large-Scale Conversational AI Agents](https://arxiv.org/abs/1911.02557) (Ponnusamy et al., Amazon 2019)
 1. [A scalable framework for learning from implicit user feedback to improve natural language understanding in large-scale conversational AI systems](https://arxiv.org/abs/2010.12251) (Park et al., Amazon 2020)
+1. [Agent QA](https://github.com/vostride/agent-qa): a source-available QA agent that runs natural-language web and mobile tests and retains test memory across runs, illustrating an application-level feedback loop.
 
 User feedback design for conversation AI is an under-researched area so there aren't many resources yet, but I hope to see that will soon change.
 
