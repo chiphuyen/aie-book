@@ -170,6 +170,9 @@ I also wrote a post on [sampling for text generation](https://huyenchip.com/2024
     A fun paper that uses AI to discover novel AI behaviors. They use methods with various degrees of automation to generate evaluation sets for 154 diverse behaviors.
 11. [Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models](https://arxiv.org/abs/2309.01219) (Zhang et al., 2023)
 12. OpenRouter's [LLM Rankings](https://openrouter.ai/rankings) shows the top open source models on their platform, ranked by their usage (token volume). This can help you evaluate open source models by popularity. I wish more inference services would publish statistics like this.
+13. [AI Talks](https://aietalks.com/tags/evals)
+
+    Searchable summaries of AI Engineer talks on building and evaluating LLM applications, with timestamped key ideas and a read-only MCP server.
 
 ## Chapter 5. Prompt Engineering
 
