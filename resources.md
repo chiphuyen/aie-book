@@ -253,6 +253,9 @@ I also wrote a post on [sampling for text generation](https://huyenchip.com/2024
 10. [Book] [Artificial Intelligence: A Modern Approach](https://www.amazon.com/Artificial-Intelligence-A-Modern-Approach/dp/0134610997) (Russell and Norvig, 4th edition is in 2020)
     
     Planning is closely related to search, and this classic book has a several in-depth chapters on search.
+11. [Heym: Agent Architecture](https://heym.run/docs/reference/agent-architecture) (Heym, 2026)
+
+    Describes how an agent runtime dispatches tools and sub-agents, saves state for a human review, and resumes the run from the saved snapshot.
 
 ## Chapter 7. Finetuning
 
